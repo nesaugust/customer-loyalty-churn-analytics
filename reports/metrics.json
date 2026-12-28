@@ -1,0 +1,68 @@
+{
+  "validation": {
+    "one row per member": true,
+    "one row per sale": true,
+    "no missing values": true,
+    "every purchase belongs to a known member": true,
+    "every redemption belongs to a known member": true,
+    "sales amounts are positive": true,
+    "frequency matches the purchase records": true,
+    "monetary value matches the purchase records": true,
+    "recency matches the purchase records (within one day)": true,
+    "RFM score is the sum of its three parts": true,
+    "churned means no purchase in 2019": true
+  },
+  "kpis": {
+    "customers": 3214,
+    "active": 2432,
+    "churned": 782,
+    "churn_rate": 0.2433,
+    "revenue": 4446724.6,
+    "top_20pct_revenue_share": 0.7914,
+    "points_redeemed_share": 0.7112,
+    "segments": {
+      "Lost": {
+        "customers": 337,
+        "revenue": 10037.2,
+        "churn_rate": 1.0,
+        "revenue_share": 0.0023
+      },
+      "At Risk": {
+        "customers": 591,
+        "revenue": 66266.62,
+        "churn_rate": 0.4755,
+        "revenue_share": 0.0149
+      },
+      "Potential": {
+        "customers": 802,
+        "revenue": 246283.86,
+        "churn_rate": 0.1658,
+        "revenue_share": 0.0554
+      },
+      "Loyal": {
+        "customers": 741,
+        "revenue": 833287.72,
+        "churn_rate": 0.0418,
+        "revenue_share": 0.1874
+      },
+      "Champions": {
+        "customers": 743,
+        "revenue": 3290849.2,
+        "churn_rate": 0.0,
+        "revenue_share": 0.7401
+      }
+    }
+  },
+  "churn_model": {
+    "behaviour_only": {
+      "roc_auc": 0.854,
+      "churners_caught_in_top_20pct": 0.549,
+      "precision_in_top_20pct": 0.667
+    },
+    "behaviour_and_survey": {
+      "roc_auc": 0.923,
+      "churners_caught_in_top_20pct": 0.65,
+      "precision_in_top_20pct": 0.79
+    }
+  }
+}
